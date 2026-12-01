@@ -1,4 +1,4 @@
-# RAFWEAR: Wear Your Identity. (v2, new theme)
+# RAFWEAR: Wear Your Identity.
 
 ## Run it (Windows, from the project folder)
 1. Start MySQL (XAMPP Control Panel > MySQL > Start).
@@ -14,7 +14,7 @@
 
 Admin account: fill ADMIN_NAME / ADMIN_PHONE / ADMIN_PASSWORD (10+ chars) in backend\.env, run `npm run create-admin`, then delete ADMIN_PASSWORD from .env.
 
-## What changed in v2
+## What is in here
 - Theme: clay #ece8e1 page, white surfaces, #d9d4ca borders, black header/footer/buttons, 2px radius, no shadows. Syncopate headings, DM Sans body, Hind Siliguri for Bangla. Tokens live in `frontend/src/index.css` (@theme).
 - Storefront: black header (logo, search, cart), hero with black fade, filter sidebar (category / size / color chips, max-price slider, reset), cart drawer, product cards with -X% badge, floating WhatsApp + Messenger, footer with contact + "Track your order".
 - Admin: black sidebar; Dashboard (KPIs, 7-day revenue, status bars, top 5, low stock); Products (search, inline stock, visibility toggle, delete); Orders (status chips, immediate status change, printable invoice); Customers; Coupons; Settings (contact, delivery, gateway keys, change password).
