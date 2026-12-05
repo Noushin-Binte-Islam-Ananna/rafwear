@@ -7,8 +7,8 @@ export const COOKIE = 'rw_token'
 
 export const cookieOptions = {
   httpOnly: true,
-  sameSite: 'lax',
-  secure: env.isProd,
+  sameSite: 'none',
+  secure: true,
   maxAge: 7 * 24 * 60 * 60 * 1000,
 }
 
